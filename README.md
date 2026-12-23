@@ -37,14 +37,14 @@ IW-caution: $\color{#9C0707}{\text{i probably feel bad or angry and will probabl
 C+H: $\color{#9C0707}{\text{you CAN sit with me! even if I'm afk or not.}}$
 
 
-NO rp: $\color{#9C0707}{\text{in the name... Roleplay NOT open or welcome.
-ill block you.}}$
+NO rp: $\color{#9C0707}{\text{in the name... Roleplay NOT open or welcome.}}$
 
 
  </details>
  
-byi. I don't do the "after one talk we are friends" thing but You're still totally welcome to sit by me or chat I just don't like have lots of friends I don't talk with.
-don't touch/cover me unless friend
+$\color{#F10D00}{\text{BYI.}}$
+$\color{#9c0707}{\text{I don't do the "after one talk we are friends" thing but You're still totally welcome to sit by me or chat I just don't like have lots of friends I don't talk with.
+don't touch/cover me unless friend}}$
  
  
 <details>
