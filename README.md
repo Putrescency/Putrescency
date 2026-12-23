@@ -1,6 +1,6 @@
 ![](https://64.media.tumblr.com/5c21c7f506b357a50a59a0e8092c5fbc/237cac78edbe3d2f-80/s2048x3072/f7f5d6d5a8aedb1fde4668388c6ab68952330811.pnj)
 ![visitors](https://views.igorkowalczyk.dev/api/badge/Rotwalker?style=flat)
-![](https://64.media.tumblr.com/2d08a252955cf1059e4f1cdf4b2d253e/739004d019fadb58-01/s640x960/471ef2a7304ce44a2955b6126b7a20f8487809ea.jpg)
+![](https://64.media.tumblr.com/fe1fb31453e4ec4649ce557bf5cb6c5f/019925f39bf88a76-60/s640x960/7c230e608408fa2f6e89628b7ec83e1f2f076ffa.gifv)
 
 $\color{#C8AF86}{\text{I am very moody.}}$
 
