@@ -15,12 +15,14 @@ $\color{#510F12}{\text{NEVER call me bro.}}$
 
 <details> 
  <summary> $\color{#F10D00}{\textsf{status meaning!}}$</summary>
-🟢 - interact! im online and possibly looking for someone to talk with
+🟢 - $\color{#F10D00}{\text{interact! im online and possibly looking for someone to talk with}}$
 
 
-🌙 - away so away from keyboard or offtab
+🌙 - $\color{#F10D00}{\text{busy or offtab. W2I}}$
 
-⛔ - busy or not in the mood to talk with others that arent my friend 
+
+⛔ - $\color{#F10D00}{\text{busy or not in the mood to talk with others that arent my friend }}$
+
 
 💬 - looking for a chat. i dont use this often but its in the name
 
