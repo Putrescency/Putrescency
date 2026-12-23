@@ -10,7 +10,7 @@ $\color{#c8af86}{\text{NEVER call me bro.}}$
 
 [staw](https://munroeeeee.straw.page)
  for gimmick sending
-![](https://64.media.tumblr.com/491bdccd7c8370577073b380a90acb77/bbb5d3d6d8154d93-45/s2048x3072/c03d2e81f173b5b07e5ce57977dbe4eb9ff3c47b.pnj)
+![](https://64.media.tumblr.com/6ceeaeee0302db4ab68b65be1a0d1d46/5e0ee0d65d49b4fd-64/s1280x1920/12704998519eb36535835f3cd95bb707ec9fb9ce.pnj)
 
 <details> 
  <summary> $\color{#e2d0aa}{\textsf{status meaning!}}$</summary>
