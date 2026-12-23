@@ -24,17 +24,22 @@ $\color{#510F12}{\text{NEVER call me bro.}}$
 ⛔ - $\color{#F10D00}{\text{busy or not in the mood to talk with others that arent my friend }}$
 
 
-💬 - looking for a chat. i dont use this often but its in the name
+💬 - $\color{#F10D00}{\text{looking for a chat. i dont use this often but its in the name.}}$
 
-🎭- roleplay welcome. I don't use this much either 
 
-IWC: interact with care; im probly upset and would prefer if you were being pushy, sarcastic or just mean in general 
+🎭- $\color{#F10D00}{\text{roleplay welcome. I don't use this much either.}}$
 
-IW-caution: i probably feel bad or angry and will probably say something that might hurt your feelings. will definitely be uncomfortable 
+Name:
+IWC: $\color{#F10D00}{\text{interact with care; im probly upset and would prefer if you were being pushy, sarcastic or just mean in general }}$
 
-C+H: you CAN sit with me! even if I'm afk or not. i love it when others sit with me 
+IW-caution:$\color{#F10D00}{\text{i probably feel bad or angry and will probably say something that might hurt your feelings. will definitely be uncomfortable 
+}}$
 
-NO rp: in the name... Roleplay NOT open or welcome. ill block you or say something that might make you feel bad
+C+H:$\color{#F10D00}{\text{you CAN sit with me! even if I'm afk or not.}}$
+
+
+NO rp: $\color{#F10D00}{\text{in the name... Roleplay NOT open or welcome. ill block you.}}$
+
  </details>
  
 byi. I don't do the "after one talk we are friends" thing but You're still totally welcome to sit by me or chat I just don't like have lots of friends I don't talk with.
