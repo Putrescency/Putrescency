@@ -30,10 +30,9 @@ $\color{#510F12}{\text{NEVER call me bro.}}$
 🎭- $\color{#F10D00}{\text{roleplay welcome. I don't use this much either.}}$
 
 Name:
-IWC: $\color{#F10D00}{\text{interact with care; im probly upset and would prefer if you were being pushy, sarcastic or just mean in general }}$
+IWC: $\color{#F10D00}{\text{interact with care; im probly upset and would prefer if you were being pushy, sarcastic or just mean in general}}$
 
-IW-caution:$\color{#F10D00}{\text{i probably feel bad or angry and will probably say something that might hurt your feelings. will definitely be uncomfortable 
-}}$
+IW-caution:$\color{#F10D00}{\text{i probably feel bad or angry and will probably say something that might hurt your feelings. will definitely be uncomfortable}}$
 
 C+H:$\color{#F10D00}{\text{you CAN sit with me! even if I'm afk or not.}}$
 
