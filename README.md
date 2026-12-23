@@ -64,4 +64,4 @@ NO rp: in the name... Roleplay NOT open or welcome. ill block you or say somethi
   ![❤️❤️](https://64.media.tumblr.com/81f13d6e48c4f1d21dbbed539c6579c8/2eaf92485d9e8f59-5c/s250x400/e9c4deffbdb9efb6e3b36a6c2a91b29d79722248.pnj)![I HOPE I MAKE IT](https://64.media.tumblr.com/3d5724ade5f511be9ad68905c26f555d/b9f0667efe8d33e6-df/s1280x1920/014e2396ccb5900394b6dd15b18bfa7496b73f5e.jpg)
 </details>
 
-![](https://64.media.tumblr.com/6265e227960ca2fe3d62076f1eeaccd8/d96bc9551b2b1337-62/s2048x3072/0135b2760d3c76d042f8ddac55ee6833da0ae886.pnj)
+![](https://64.media.tumblr.com/c21a1df627de0a009e896b5d1ffa5635/019925f39bf88a76-85/s640x960/f140e06de9cc15f2f8a6177a2d6ed991ab894126.gifv)
