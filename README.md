@@ -50,7 +50,7 @@ $\color{#9c0707}{\text{chat I just don't like have lots of friends I don't talk 
 $\color{#F10D00}{\text{don't touch/cover me unless friend or I have c+h}}$
  
 <details>
-  <summary>stamps</summary>
+  <summary>$\color{#F10D00}{\text{stamps.}}$</summary>
   
   ![👁️](https://64.media.tumblr.com/eee663247e2c73191e41148d7c2c617e/cfa03931bb88b3e8-05/s250x400/c074d5f86b0f7330389190c7d19c756d4f0e0ea0.gifv)![✓](https://64.media.tumblr.com/2b9ff9035bf32edfa12f0a5427d5b7ea/34806d6b558094b4-07/s250x400/5d3bbf7a0b5ddc6238ccd4a9f45c37b048430f93.gifv)
 ![](https://64.media.tumblr.com/f85f081026984f33e1f5ef6cfd0b61a9/726ff73acd0cc5e3-50/s250x400/b4529ef783a7ff6227fa42956190a17a82687cb2.webp)![](https://64.media.tumblr.com/f2ebccf4e6475495e929b304b39bd0ce/726ff73acd0cc5e3-02/s250x400/2768a06290472d886db27ad6b73058381a71560c.gifv)
