@@ -37,7 +37,8 @@ IW-caution: $\color{#9C0707}{\text{i probably feel bad or angry and will probabl
 C+H: $\color{#9C0707}{\text{you CAN sit with me! even if I'm afk or not.}}$
 
 
-NO rp: $\color{#510F12}{\text{in the name... Roleplay NOT open or welcome. ill block you.}}$
+NO rp: $\color{#9C0707}{\text{in the name... Roleplay NOT open or welcome. ill block you.}}$
+
 
  </details>
  
