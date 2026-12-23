@@ -37,7 +37,8 @@ C+H: you CAN sit with me! even if I'm afk or not. i love it when others sit with
 NO rp: in the name... Roleplay NOT open or welcome. ill block you or say something that might make you feel bad
  </details>
  
-byi.
+byi. I don't do the "after one talk we are friends" thing but You're still totally welcome to sit by me or chat I just don't like have lots of friends I don't talk with.
+don't touch/cover me unless friend
  
  
 <details>
