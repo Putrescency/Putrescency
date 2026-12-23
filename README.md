@@ -46,7 +46,8 @@ $\color{#F10D00}{\text{BYI.}}$
 $\color{#9c0707}{\text{I don't do the "after one talk we are friends" thing}}$
 $\color{#9c0707}{\text{but You're still totally welcome to sit by me or}}$
 $\color{#9c0707}{\text{chat I just don't like have lots of friends I don't talk with}}$
-$\color{#9c0707{\text{don't touch/cover me unless friend}}$
+
+$\color{#F10D00}{\text{don't touch/cover me unless friend or I have c+h}}$
  
 <details>
   <summary>stamps</summary>
