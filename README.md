@@ -1,4 +1,4 @@
-![](https://64.media.tumblr.com/6265e227960ca2fe3d62076f1eeaccd8/d96bc9551b2b1337-62/s2048x3072/0135b2760d3c76d042f8ddac55ee6833da0ae886.pnj)
+![](https://64.media.tumblr.com/bd1c7c76589cf4b1154e9c24775f3e97/08b6024acb610772-33/s640x960/1a7930624edd31ac4fb4f49785558d2e8935b2a4.gifv)
 ![visitors](https://views.igorkowalczyk.dev/api/badge/Rotwalker?style=flat)
 ![](https://64.media.tumblr.com/d423786aff2e5353635892bdcedb9009/019925f39bf88a76-03/s640x960/b9c5f04143dbe3d4c442856a9a23248fcdf986af.gifv)
 ![help](https://64.media.tumblr.com/e8ae7c9d327434214005f2759e10d8c5/08b6024acb610772-57/s400x600/ea288684465fe91c5727dc6d22d5b6168070951d.gifv)
