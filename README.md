@@ -1,6 +1,7 @@
 ![](https://64.media.tumblr.com/6265e227960ca2fe3d62076f1eeaccd8/d96bc9551b2b1337-62/s2048x3072/0135b2760d3c76d042f8ddac55ee6833da0ae886.pnj)
 ![visitors](https://views.igorkowalczyk.dev/api/badge/Rotwalker?style=flat)
 ![](https://64.media.tumblr.com/d423786aff2e5353635892bdcedb9009/019925f39bf88a76-03/s640x960/b9c5f04143dbe3d4c442856a9a23248fcdf986af.gifv)
+![help](https://64.media.tumblr.com/e8ae7c9d327434214005f2759e10d8c5/08b6024acb610772-57/s400x600/ea288684465fe91c5727dc6d22d5b6168070951d.gifv)
 
 $\color{#C8AF86}{\text{I am very moody.}}$
 
@@ -63,4 +64,3 @@ NO rp: in the name... Roleplay NOT open or welcome. ill block you or say somethi
   ![❤️❤️](https://64.media.tumblr.com/81f13d6e48c4f1d21dbbed539c6579c8/2eaf92485d9e8f59-5c/s250x400/e9c4deffbdb9efb6e3b36a6c2a91b29d79722248.pnj)![I HOPE I MAKE IT](https://64.media.tumblr.com/3d5724ade5f511be9ad68905c26f555d/b9f0667efe8d33e6-df/s1280x1920/014e2396ccb5900394b6dd15b18bfa7496b73f5e.jpg)
 </details>
 
-![bottoentetthz](https://64.media.tumblr.com/e8ae7c9d327434214005f2759e10d8c5/08b6024acb610772-57/s400x600/ea288684465fe91c5727dc6d22d5b6168070951d.gifv)
