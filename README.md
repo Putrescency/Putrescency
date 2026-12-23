@@ -48,7 +48,6 @@ $\color{#9c0707}{\text{but You're still totally welcome to sit by me or}}$
 $\color{#9c0707}{\text{chat I just don't like have lots of friends I don't talk with}}$
 $\color{#9c0707{\text{don't touch/cover me unless friend}}$
  
- 
 <details>
   <summary>stamps</summary>
   
