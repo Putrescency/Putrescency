@@ -3,14 +3,8 @@
 ![](https://64.media.tumblr.com/d423786aff2e5353635892bdcedb9009/019925f39bf88a76-03/s640x960/b9c5f04143dbe3d4c442856a9a23248fcdf986af.gifv)
 ![help](https://64.media.tumblr.com/e8ae7c9d327434214005f2759e10d8c5/08b6024acb610772-57/s400x600/ea288684465fe91c5727dc6d22d5b6168070951d.gifv)
 
-$\color{#F10D00}{\text{I am very moody.}}$
 
-$\color{#9C0707}{\text{exclusively Non human/masculine terms.}}$
-$\color{#510F12}{\text{NEVER call me bro.}}$
-
-
-[staw](https://munroeeeee.straw.page)
- for gimmick sending
+[staw gimmick](https://munroeeeee.straw.page)
 ![](https://64.media.tumblr.com/6ceeaeee0302db4ab68b65be1a0d1d46/5e0ee0d65d49b4fd-64/s1280x1920/12704998519eb36535835f3cd95bb707ec9fb9ce.pnj)
 
 <details> 
@@ -48,7 +42,12 @@ $\color{#9c0707}{\text{but You're still totally welcome to sit by me or}}$
 $\color{#9c0707}{\text{chat I just don't like have lots of friends I don't talk with}}$
 
 $\color{#F10D00}{\text{don't touch/cover me unless friend or I have c+h}}$
- 
+ $\color{#F10D00}{\text{I am very moody.}}$
+
+$\color{#9C0707}{\text{exclusively Non human/masculine terms.}}$
+$\color{#510F12}{\text{NEVER call me bro.}}$
+
+
 <details>
   <summary>$\color{#F10D00}{\text{stamps.}}$</summary>
   
